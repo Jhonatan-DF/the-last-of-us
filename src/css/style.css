@@ -1,0 +1,54 @@
+body {
+  font-family: "Poppins", sans-serif;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.carrossel {
+  background-color: antiquewhite;
+}
+
+.conteudo {
+  background-color: bisque;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-evenly;
+}
+
+.informacoes {
+  background-color: black;
+}
+
+.conteudo .informacoes .logo {
+  max-width: 350px;
+  filter: invert(1);
+  margin-bottom: 80px;
+}
+
+.conteudo .informacoes .descricao {
+  width: 50%;
+  font-size: 1.2rem;
+  color: #ffffffff;
+  line-height: 1.5;
+  letter-spacing: 0.1rem;
+}
+
+.botoes-carrossel {
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.botoes-carrossel .botao{
+    background-color: yellowgreen;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border: 2px solid transparent;
+    border-color: #ffffffff;
+}
