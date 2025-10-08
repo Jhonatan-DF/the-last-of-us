@@ -6,6 +6,7 @@
     <title>The Last Of Us - Série</title>
     <link rel="stylesheet" href="./src/css/reset.css" />
     <link rel="stylesheet" href="./src/css/style.css" />
+    <link rel="stylesheet" href="./src/css/responsivo.css">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,30 +16,51 @@
   </head>
   <body>
     <main>
-      <!-- <div class="carrossel">
-        <img src="./assets/images/tlou-1.jpg" alt="Ellie e joel" />
+      <div class="carrossel">
         <img
+          class="imagem ativa"
+          src="./assets/images/tlou-1.jpg"
+          alt="Ellie e joel"
+        />
+
+        <img
+          class="imagem "
           src="./assets/images/tlou-2.jpg"
           alt="Personagens da série The Last Of Us"
         />
-        <img src="./assets/images/tlou-3.jpg" alt="Joel olhando pela janela" />
+
         <img
+          class="imagem"
+          src="./assets/images/tlou-3.jpg"
+          alt="Joel olhando pela janela"
+        />
+
+        <img
+          class="imagem"
           src="./assets/images/tlou-4.jpg"
           alt=" Ellie e tess se ajuelhando"
         />
+
         <img
+          class="imagem"
           src="./assets/images/tlou-5.jpg"
           alt=" Ellie e joel caminhando pela cidade destruida"
         />
+
         <img
+          class="imagem"
           src="./assets/images/tlou-6.jpg"
           alt="Joel segurando uma lanterna"
         />
-      </div> -->
+      </div>
 
       <div class="conteudo">
         <div class="informacoes">
-          <img class="logo" src="./assets/images/logo.png" alt="Logo The Last Of Us" />
+          <img
+            class="logo"
+            src="./assets/images/logo.png"
+            alt="Logo The Last Of Us"
+          />
 
           <p class="descricao">
             Lorem ipsum dolor sit amet consectetur adipisicing elit.
@@ -46,20 +68,19 @@
             doloremque, cumque possimus hic ex modi obcaecati facere, voluptas
             unde voluptate sit in. Quisquam?
           </p>
-          
         </div>
 
         <div class="botoes-carrossel">
+          <button class="botao selecionado"></button>
           <button class="botao"></button>
+          <button class="botao selecionado"></button>
           <button class="botao"></button>
-          <button class="botao"></button>
-          <button class="botao"></button>
-          <button class="botao"></button>
+          <button class="botao selecionado"></button>
           <button class="botao"></button>
         </div>
       </div>
 
-      <!-- <aside class="menu-lateral">
+      <aside class="menu-lateral">
         <ul>
           <li>
             <a href="https://github.com/Jhonatan-DF" target="_blank">
@@ -81,7 +102,7 @@
             </a>
           </li>
         </ul>
-      </aside> -->
+      </aside>
     </main>
   </body>
 </html>
